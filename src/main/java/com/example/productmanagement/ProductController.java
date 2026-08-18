@@ -14,7 +14,7 @@ public class ProductController {
         this.productService = productService;
     }
 
-    @GetMapping("/products")
+    @GetMapping("/api/products")
     public ArrayList<Product> getAllProduct () {
         return productService.getAllProduct();
     }
